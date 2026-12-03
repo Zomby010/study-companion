@@ -1,0 +1,9 @@
+{
+  "name": "study-companion",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "start": "python3 -m http.server 3001 --bind 127.0.0.1",
+    "test": "node --test tests/*.test.js"
+  }
+}
